@@ -16,6 +16,7 @@ Colour direction in one line: black headings and light hairlines carry the page,
 - `references/rules.md`: the brand rules for data graphics. Read it when writing headlines and notes, or when reviewing a preview.
 - `references/collateral.md`: the A4 institutional brief recipe (page grid, type, colour roles, tables, spacing). Read it for any A4 piece in the Sanctum file.
 - `references/figma.md`: file key, component IDs, link format, reference frames, and what to do when a build fails.
+- `references/blog-covers.md`: draft rules for sanctum.so/blog covers (expression per post type, 2400 x 1350 format, thumbnail legibility, Core, Trust, Fun and listing layouts). Read it for any blog cover, and tell the person it is still a draft.
 - `scripts/check_spec.py`: checks a spec against the rules.
 - `scripts/csv_to_series.py`: turns a CSV export (DefiLlama, Dune, a sheet) into spec fields, with running totals, weekly sums and downsampling.
 - `scripts/pick_option.py`: keeps the chosen emphasis option and deletes the other two.
