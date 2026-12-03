@@ -31,9 +31,13 @@ Ask Claude for a chart in plain language, for example:
 
 Claude recommends a chart type, you pick one, and it builds the slide.
 
+## Blog covers (draft)
+
+Covers for sanctum.so/blog follow `references/blog-covers.md`: which expression to use per post type (Core, Trust or Fun), the 2400 x 1350 format, the sizes that survive the blog's 313 x 176 index card, and what fills the right half (app mockups, logo cards, one chart). It is a proposal drafted from the first three covers made with the brand system, pending a matching section in the Figma READ ME.
+
 ## Layout
 
 - `SKILL.md`: the skill instructions Claude reads
-- `references/`: templates, brand rules, Figma and collateral guides
+- `references/`: templates, brand rules, Figma and collateral guides, blog covers
 - `scripts/`: builders and checks (`core.js`, `templates/`, `check_spec.py`, `csv_to_series.py`)
 - `test/`: sample specs
